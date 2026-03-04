@@ -1,1 +1,1 @@
-# cli-sesd
+A simple and extensible command-line interface tool built with TypeScript.
